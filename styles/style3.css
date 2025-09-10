@@ -1,0 +1,30 @@
+#Header {
+  background-color: #51A7F9;
+  align-content: center;
+  width: 800px;
+}
+#content{
+    background-color: #6FC042;
+    height: 200px;
+    width: 400px;
+    justify-content: end;
+}
+#sidebar {
+  background-color: yellowgreen;
+  height: 200px;
+  width: 400px;
+}
+#sidebar {
+  background-color: #B36AE2;
+  width: 400px;
+}
+#Twin{
+    background-color: #F39019;
+    height: 200px;
+    width: 400px;
+}
+#Twin2{
+    background-color: #F39019;
+    height: 200px;
+    width: 400px;
+}

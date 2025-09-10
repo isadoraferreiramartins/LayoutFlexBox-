@@ -1,0 +1,42 @@
+#boxHeader{
+    background-color: #cd5d7d;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 800;
+}
+#Box2{
+    background-color: #f14668;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    font-weight: 800;
+  
+    
+}
+#Box5{
+    background-color: #cd5d7d;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    font-weight: 800px;
+    font-size: 38px;
+
+}
+#Box3{
+    background-color: #ffd880;
+    width: 300px;
+    height: 200px;
+}
+#Box4{
+    background-color: #f14668;
+      width: 300px;
+}
+#Box6{
+    background-color: #8ac4d0;
+      width: 300px;
+        height: 100px;
+}
+#Box7{
+    background-color: #fb743e;
+}
+
